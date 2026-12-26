@@ -1,12 +1,7 @@
 package io.github.kvh14.cosmos.dto;
 
-public class ApodResponse {
-    private String title;
-    private localDate date;
-    private String explanation;
-    private String url;
-    private String hdurl;
-    private String copyright;
+import java.time.LocalDate;
 
+public record ApodResponse(String title,LocalDate date,String explanation,String url,String hdUrl,String copyright,String mediaType){
 
 }
